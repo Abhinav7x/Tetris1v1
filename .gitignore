@@ -1,0 +1,18 @@
+# Build and IDE files
+build/
+.gradle/
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Android specific
+android/build/
+android/google-services.json
+
+# Backend specific
+backend/node_modules/
+backend/.env
+
+# Shared assets (auto-generated or temporary)
+assets/processed/
